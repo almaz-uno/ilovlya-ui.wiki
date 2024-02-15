@@ -1,0 +1,7 @@
+= Ilovlya media center
+
+Welcome to Ilovlya media center
+
+Please, access this documentation in:
+
+* link:./ru/home.asciidoc[Russian/Русский]
