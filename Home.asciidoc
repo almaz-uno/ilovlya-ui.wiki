@@ -4,4 +4,4 @@ Welcome to Ilovlya media center
 
 Please, access this documentation in:
 
-* link:./ru/home.asciidoc[Russian/Русский]
+* link:./ru/ru.asciidoc[Russian/Русский]
